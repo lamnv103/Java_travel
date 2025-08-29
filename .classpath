@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="D:/Java/DACS_1/mssql-jdbc-12.6.1.jre11.jar"/>
+	<classpathentry kind="lib" path="D:/Java/DACS_1/com.jgoodies.common_1.8.1.v20240327-0800.jar"/>
+	<classpathentry kind="lib" path="D:/Java/DACS_1/com.jgoodies.forms_1.9.0.v20240327-0800.jar"/>
+	<classpathentry kind="lib" path="D:/Ki2Nam1/DACS1/DACS_1/jcalendar-1.4.jar"/>
+	<classpathentry kind="lib" path="D:/Java/jfreechart-1.0.19/lib/jfreechart-1.0.19.jar"/>
+	<classpathentry kind="lib" path="D:/Java/jfreechart-1.0.19/lib/hamcrest-core-1.3.jar"/>
+	<classpathentry kind="lib" path="D:/Java/jfreechart-1.0.19/lib/jcommon-1.0.23.jar"/>
+	<classpathentry kind="lib" path="D:/APP/javax.mail-1.6.2.jar"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="D:/Java/DACS_1/jakarta.activation-1.2.2.jar"/>
+	<classpathentry kind="lib" path="D:/Java/jfreechart-1.0.19/jfreechart-1.0.19-demo.jar"/>
+	<classpathentry kind="lib" path="D:/Java/DACS_1/json-20240303.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
